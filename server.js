@@ -57,7 +57,6 @@ const corsOptions = {
 };
 
 app.use(cors(corsOptions));
-app.options("*", cors(corsOptions));
 
 // Stripe webhook must be able to read raw body for signature verification.
 // Declare webhook route BEFORE JSON body parser.
